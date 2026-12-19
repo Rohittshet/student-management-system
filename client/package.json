@@ -19,6 +19,7 @@
   "devDependencies": {
     "@babel/parser": "^7.28.0",
     "@babel/traverse": "^7.28.0",
+    "rollup": "npm:@rollup/wasm-node@^4.71.1",
     "vite": "^7.1.4"
   }
 }
